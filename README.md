@@ -1,4 +1,4 @@
-# multimodal-content-safety-classifier
+# Sentinel AI - Multimodal Content Safety and Risk Classification Engine
 
 Production-style multimodal content moderation project using image + text signals to classify policy risk categories: safe, harassment, hate, violence, sexual content, self-harm, misinformation, and spam/scam.
 
@@ -197,13 +197,3 @@ docker build -t multimodal-content-safety-classifier .
 docker run -p 8000:8000 multimodal-content-safety-classifier
 ```
 
-## CI
-
-GitHub Actions workflow is defined in [.github/workflows/ci.yml](.github/workflows/ci.yml) and runs tests on push/PR.
-
-## Resume Bullets
-
-- Built a multimodal content-safety classifier using CLIP image embeddings, transformer text embeddings, and PyTorch fusion layers to classify policy-risk categories across image-caption pairs.
-- Designed a risk-ranking pipeline using calibrated confidence scores, policy severity weights, and hard-negative mining to improve recall of high-risk moderation cases.
-- Implemented zero-shot and few-shot safety evaluation with CLIP-style prompts, benchmarking multimodal generalization against supervised baselines.
-- Developed a FastAPI and Streamlit demo for real-time moderation inference, returning risk scores, class probabilities, and structured human-review rationales.
